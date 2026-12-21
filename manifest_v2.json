@@ -29,6 +29,11 @@
       "title": "QQ群",
       "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=Q7l%2Bs%2BOL6mI0bnGKEHLJERyjEDwDIchqmK%2BPRUo%2FgooRGHCeN1bmcM8L8dwQ0ZLi&busi_data=eyJncm91cENvZGUiOiI3OTM0NjQ0NTEiLCJ0b2tlbiI6IkVkVm1SUmZ6Ny9qbnFmNkVjM2RPR3hPejJkemhzdWJ2alI1dEk2NWxyZHV0WkNndVJTNmtNdG5hYndZODVra20iLCJ1aW4iOiI5NzEzNzMzMjcifQ%3D%3D&data=bE5NAKoBo6EoNeJ3in7Wg29ItMtQMHo2tOxW5xd406waANyrEC535hQbHbdmD0hkg1Fzi2oWmjbVh0FKxANDWA&svctype=4&tempid=h5_group_info",
       "icon": "chat"
+    },
+    {
+      "title": "爱发电购买链接",
+      "url": "https://afdian.com/item/5386980cfcff11f1a2fe525400c8052f",
+      "icon": "shopping-cart-simple"
     }
   ],
   "downloads": {
@@ -113,5 +118,14 @@
       "versionCode": 18
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "腕上验证器"
+        }
+      ]
+    }
+  }
 }
