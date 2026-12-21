@@ -1,0 +1,117 @@
+{
+  "item": {
+    "id": "com.linote.authenticator",
+    "restype": "quick_app",
+    "name": "腕上验证器",
+    "description": "把 2FA 验证码搬到手环上：抬腕就能看 6 位动态验证码，不用掏手机开验证器 App。\n\n功能\n\n- 手环本地生成 TOTP 验证码（默认 6 位 / 30 秒），支持 8 位、自定义周期、SHA1/SHA256/SHA512、HOTP 计数器型\n- 免费版限添加 3 个账号（周期固定 30 秒）；完整版无限添加，批量粘贴 otpauth 链接一次导入多条\n- 分组管理：工作（蓝）/ 个人（绿）/ 银行（金）/ 其它（紫）四组不同颜色，手环标题下四按钮一键筛选（再点已选分组显示全部），卡片标签/倒计时/进度条同色\n- 每张验证码卡片单独倒计时（剩余秒数 + 进度条），验证码自动刷新\n- 应用密码（完整版）：4 位数字，插件里设置，手环每次打开应用都要输入解锁；只同步加盐哈希到手环，忘记密码可在插件清除重设\n- 周期设置（完整版）：15 / 30 / 60 / 90 秒可选，不同账号设不同周期，手环上每张卡倒计时就不同步（周期须与服务商要求一致，绝大多数是 30 秒）\n- 同步后离线可用，不依赖手机联网\n\n导入方式（AstroBox 插件）\n\n在 AstroBox 安装同名「腕上验证器」插件配置（两个页签：左「账号配置」、右「完整版激活」）。\n\n1. 点选分组（工作 / 个人 / 银行 / 其它，无自定义分组）\n2. 手动密钥：填名称/账号，粘贴 Base32 密钥；周期 15 / 30 / 60 / 90 秒可选（默认 30 秒，须与服务商要求一致）\n3. 二维码导入：插件没有扫码接口，把二维码解码出的 `otpauth://` 链接粘贴进来即可，多条可一次粘贴批量导入\n4. 点「添加账号」自动同步，或点「同步到手环」；先在手环打开「腕上验证器」应用\n5. 完整版在插件右侧页签激活（绑定爱发电一键激活，或订单号 / AUTH- 激活码同一输入框）；应用密码也在该页设置/清除\n\n隐私\n\n密钥明文保存在插件目录与手环本地存储，不联网上传（激活核单除外，只传账号/型号标识）。请妥善保管，勿泄露密钥或同步包。",
+    "preview": [
+      "media/1000037901.png",
+      "media/1000037897.png",
+      "media/1000037896.png",
+      "media/1000037898.png"
+    ],
+    "icon": "media/1000037894.png",
+    "cover": "media/1000037901.png",
+    "author": [
+      {
+        "name": "Lino99",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "Lino笔记",
+      "url": "https://www.linote.top/",
+      "icon": "note"
+    },
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=Q7l%2Bs%2BOL6mI0bnGKEHLJERyjEDwDIchqmK%2BPRUo%2FgooRGHCeN1bmcM8L8dwQ0ZLi&busi_data=eyJncm91cENvZGUiOiI3OTM0NjQ0NTEiLCJ0b2tlbiI6IkVkVm1SUmZ6Ny9qbnFmNkVjM2RPR3hPejJkemhzdWJ2alI1dEk2NWxyZHV0WkNndVJTNmtNdG5hYndZODVra20iLCJ1aW4iOiI5NzEzNzMzMjcifQ%3D%3D&data=bE5NAKoBo6EoNeJ3in7Wg29ItMtQMHo2tOxW5xd406waANyrEC535hQbHbdmD0hkg1Fzi2oWmjbVh0FKxANDWA&svctype=4&tempid=h5_group_info",
+      "icon": "chat"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-方屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmrw5xring": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-方屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmrw6": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-方屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmb10": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmb10p": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-方屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmb10nfc": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmb11": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmb9": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmb11nfc": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmb9p": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-方屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmws3": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmws4xring": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmws441": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmws4": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmws541": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    },
+    "xmws5": {
+      "version": "1.5.4",
+      "file_name": "downloads/腕上验证器-圆屏窄屏-v1.5.4.rpk",
+      "versionCode": 18
+    }
+  },
+  "ext": {}
+}
