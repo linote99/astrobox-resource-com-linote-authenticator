@@ -124,7 +124,8 @@
   "ext": {
     "forceUpdate": {
       "version": "1.7.2",
-      "strategy": "prompt"
+      "strategy": "prompt",
+      "reason": "配套插件已更新，旧版应用可能不再适配，请更新此版本"
     },
     "bundledResources": {
       "recommended": [
