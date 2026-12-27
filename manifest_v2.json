@@ -121,11 +121,6 @@
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "1.8.39",
-      "strategy": "prompt",
-      "reason": "此次更新增加电子书，相册，漫画等多项功能，为保障功能使用安完整性，建议所有用户更新此版本"
-    },
     "bundledResources": {
       "recommended": [
         {
