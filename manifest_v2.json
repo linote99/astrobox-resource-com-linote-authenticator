@@ -36,88 +36,93 @@
       "title": "爱发电购买链接",
       "url": "https://afdian.com/item/5386980cfcff11f1a2fe525400c8052f",
       "icon": "shopping-cart-simple"
+    },
+    {
+      "title": "使用指南",
+      "url": "https://www.linote.top/posts/wrist-vault/",
+      "icon": "link"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-方屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-方屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmrw5xring": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-方屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-方屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmrw6": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-方屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-方屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmb10": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-窄屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-窄屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmb10p": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-方屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-方屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmb10nfc": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-窄屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-窄屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmb11": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-窄屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-窄屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmb9": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-窄屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-窄屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmb11nfc": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-窄屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-窄屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmb9p": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-方屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-方屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmws3": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-圆屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-圆屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmws4xring": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-圆屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-圆屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmws441": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-圆屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-圆屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmws4": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-圆屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-圆屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmws541": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-圆屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-圆屏-v1.8.47.release.rpk",
+      "versionCode": 81
     },
     "xmws5": {
-      "version": "1.8.46",
-      "file_name": "downloads/腕上保险箱-圆屏-v1.8.46.release.rpk",
-      "versionCode": 80
+      "version": "1.8.47",
+      "file_name": "downloads/腕上保险箱-圆屏-v1.8.47.release.rpk",
+      "versionCode": 81
     }
   },
   "ext": {
